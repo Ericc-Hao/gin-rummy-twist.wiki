@@ -1,5 +1,5 @@
 ## Overview
-This guide provides instructions for setting up and running the frontend on your local development environment. Please ensure all prerequisites are met, including having Node.js (v14.x or higher) and a preferred package manager (`npm`, `yarn`, `pnpm`, or `bun`).
+This guide provides instructions for setting up and running the frontend on your local development environment. Please ensure all prerequisites are met, including having Node.js (v14.x or higher) and a preferred package manager `npm`
 
 ## Setup Instructions
 
